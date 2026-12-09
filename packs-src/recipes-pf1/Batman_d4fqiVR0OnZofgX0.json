@@ -26,92 +26,161 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-abVFmDAfMIxApd1c": {
-              "id": "abVFmDAfMIxApd1c",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.abVFmDAfMIxApd1c",
-              "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
-              "name": "Jelly Bag Cap",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.abVFmDAfMIxApd1c",
+                "qty": 5,
+                "name": "Jelly Bag Cap",
+                "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "abVFmDAfMIxApd1c",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.abVFmDAfMIxApd1c",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                    "name": "Jelly Bag Cap",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-Q8Mlg9WpuW6zKqes": {
-              "id": "Q8Mlg9WpuW6zKqes",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.Q8Mlg9WpuW6zKqes",
-              "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
-              "name": "Gloat Glow",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.Q8Mlg9WpuW6zKqes",
+                "qty": 5,
+                "name": "Gloat Glow",
+                "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
+                "data": {
+                  "component": {
+                    "id": "Q8Mlg9WpuW6zKqes",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.Q8Mlg9WpuW6zKqes",
+                    "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
+                    "name": "Gloat Glow",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-F1SSWiF1VvLWDvoK": {
-              "id": "F1SSWiF1VvLWDvoK",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.F1SSWiF1VvLWDvoK",
-              "img": "icons/consumables/mushrooms/ovate-blue.webp",
-              "name": "Blue Bill",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.F1SSWiF1VvLWDvoK",
+                "qty": 5,
+                "name": "Blue Bill",
+                "img": "icons/consumables/mushrooms/ovate-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "F1SSWiF1VvLWDvoK",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.F1SSWiF1VvLWDvoK",
+                    "img": "icons/consumables/mushrooms/ovate-blue.webp",
+                    "name": "Blue Bill",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "4": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 2
-            }
+          {
+            "id": "4",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                "qty": 2,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 2
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 250,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf1-Item-UOYRzlUw2HSELs9u": {
-              "id": "UOYRzlUw2HSELs9u",
-              "uuid": "Compendium.beavers-potions.potions-pf1.Item.UOYRzlUw2HSELs9u",
-              "img": "icons/consumables/potions/bottle-conical-corked-tied-blue.webp",
-              "name": "Batman",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf1.Item.UOYRzlUw2HSELs9u",
+                "qty": 1,
+                "name": "Batman",
+                "img": "icons/consumables/potions/bottle-conical-corked-tied-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "UOYRzlUw2HSELs9u",
+                    "uuid": "Compendium.beavers-potions.potions-pf1.Item.UOYRzlUw2HSELs9u",
+                    "img": "icons/consumables/potions/bottle-conical-corked-tied-blue.webp",
+                    "name": "Batman",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 250
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 12,
                     "skill": "kna"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

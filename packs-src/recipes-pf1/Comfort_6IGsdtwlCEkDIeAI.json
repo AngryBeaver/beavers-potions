@@ -26,59 +26,92 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-tqfcqsuPQRChhdj7": {
-              "id": "tqfcqsuPQRChhdj7",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.tqfcqsuPQRChhdj7",
-              "img": "icons/consumables/mushrooms/convex-tan.webp",
-              "name": "Husk Puff",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.tqfcqsuPQRChhdj7",
+                "qty": 5,
+                "name": "Husk Puff",
+                "img": "icons/consumables/mushrooms/convex-tan.webp",
+                "data": {
+                  "component": {
+                    "id": "tqfcqsuPQRChhdj7",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.tqfcqsuPQRChhdj7",
+                    "img": "icons/consumables/mushrooms/convex-tan.webp",
+                    "name": "Husk Puff",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 5,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf1-Item-KHCZLpOKIl9Kjy84": {
-              "id": "KHCZLpOKIl9Kjy84",
-              "uuid": "Compendium.beavers-potions.potions-pf1.Item.KHCZLpOKIl9Kjy84",
-              "img": "icons/consumables/potions/bottle-conical-corked-green.webp",
-              "name": "Comfort",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf1.Item.KHCZLpOKIl9Kjy84",
+                "qty": 1,
+                "name": "Comfort",
+                "img": "icons/consumables/potions/bottle-conical-corked-green.webp",
+                "data": {
+                  "component": {
+                    "id": "KHCZLpOKIl9Kjy84",
+                    "uuid": "Compendium.beavers-potions.potions-pf1.Item.KHCZLpOKIl9Kjy84",
+                    "img": "icons/consumables/potions/bottle-conical-corked-green.webp",
+                    "name": "Comfort",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 5
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 8,
                     "skill": "hea"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

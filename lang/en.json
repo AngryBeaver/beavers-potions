@@ -32,6 +32,19 @@
     "becomes": "Becomes {form}.",
     "formEnds": "Is no longer {form}.",
     "immune": "Immune to {what}.",
-    "criticalAgainst": "Every hit against {target} is a critical hit ({name}): if the attack of {attacker} hits, roll its damage as a critical hit."
+    "criticalAgainst": "Every hit against {target} is a critical hit ({name}): if the attack of {attacker} hits, roll its damage as a critical hit.",
+    "outdated": {
+      "title": "{module}: older recipes in your world",
+      "intro": "{count} recipes in your world are older copies of the recipes of {module} {version}. A recipe of the world replaces the compendium recipe of the same name, also for players who can't see it. Delete them and the compendium recipes are used automatically; if you changed them on purpose, keep them.",
+      "introOne": "1 recipe in your world is an older copy of a recipe of {module} {version}. A recipe of the world replaces the compendium recipe of the same name, also for players who can't see it. Delete it and the compendium recipe is used automatically; if you changed it on purpose, keep it.",
+      "actors": "{count} recipes on actors are older copies as well. They keep working until Beaver's Crafting 6.0; give them again to get the new version.",
+      "actorsOne": "1 recipe on an actor is an older copy as well. It keeps working until Beaver's Crafting 6.0; give it again to get the new version.",
+      "delete": "Delete them",
+      "deleteOne": "Delete it",
+      "keep": "Keep them",
+      "keepOne": "Keep it",
+      "deleted": "{count} older recipes deleted.",
+      "deletedOne": "1 older recipe deleted."
+    }
   }
 }

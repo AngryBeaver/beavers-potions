@@ -291,7 +291,10 @@
       {
         "id": "beavers-crafting",
         "type": "module",
-        "reason": "brew the potions from the recipes and ingredients"
+        "reason": "brew the potions from the recipes and ingredients",
+        "compatibility": {
+          "minimum": "5.1.2"
+        }
       }
     ]
   },

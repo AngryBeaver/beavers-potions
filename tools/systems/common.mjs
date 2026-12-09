@@ -5,7 +5,6 @@ export const NS = "beavers-potions";
 /** a stable 16 character id from a seed */
 export const id16 = (seed) => (seed.replace(/[^a-zA-Z0-9]/g, "") + "0000000000000000").slice(0, 16);
 export const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-export const componentKey = (uuid) => uuid.replace(/\./g, "-");
 
 export const SECONDS = { rounds: 6, minutes: 60, hours: 3600, days: 86400 };
 export const toSeconds = ([value, units]) => value * SECONDS[units];
@@ -97,26 +96,28 @@ export const RUNTIME_RULES = new Set(["light", "endOn", "aura", "turnStart", "ar
 /*  Recipes and tables                          */
 /* -------------------------------------------- */
 
-const TESTS = (skill, dc) =>
-  skill ? { fails: 1, consume: true, failsInARow: false, ands: { 1: { hits: 1, ors: { 1: { type: "SkillTest", data: { dc, skill } } } } } } : undefined;
+const KINDS = { Item: "item", AnyOf: "anyOf", RollTable: "table" };
 
-/** the recipe flags of Beaver's Crafting */
-export function recipeFlags({ name, gp, skill, dc, inputs, result }, lookup, macro) {
-  const input = {};
-  inputs.forEach(([quantity, ingredient], i) => {
-    const c = lookup(ingredient);
-    input[i + 1] = { [componentKey(c.uuid)]: { ...c, quantity } };
-  });
-  const out = lookup(result);
+/** a recipe line of Beaver's Crafting 5.0: the component (4.x) is kept in data, as the recipe sheet keeps it */
+const ingredient = (c, qty) => ({
+  kind: KINDS[c.type] ?? "item", ref: c.uuid, qty, name: c.name, img: c.img ?? "", data: { component: { ...c, quantity: qty } },
+});
+
+/** the recipe flags of Beaver's Crafting (5.0 shape; name and image are the item's) */
+export function recipeFlags({ gp, skill, dc, inputs, result }, lookup, code) {
+  const costs = inputs.map(([quantity, name], i) => ({ id: String(i + 1), options: [ingredient(lookup(name), quantity)] }));
+  if (gp) costs.push({ id: "currency", options: [{ kind: "money", ref: "gp", qty: gp, name: "gp", img: "" }] });
   const recipe = {
-    required: {},
-    input,
-    output: { 1: { [componentKey(out.uuid)]: { ...out, quantity: 1 } } },
-    currency: gp ? { name: "gp", value: gp } : undefined,
-    beaversTests: TESTS(skill, dc),
-    macro: macro ?? "",
-    folder: "Beaver's Potions",
+    version: 5,
     kind: "recipe",
+    folder: "Beaver's Potions",
+    activation: [],
+    requires: [],
+    costs,
+    results: [{ id: "1", options: [ingredient(lookup(result), 1)] }],
+    checks: skill ? { steps: [{ hits: 1, options: [{ type: "SkillTest", data: { dc, skill } }] }], fails: 1, failsInARow: false } : undefined,
+    consumeOnFail: true,
+    code: code || undefined,
   };
   return { "beavers-crafting": { subtype: "Recipe", recipe: JSON.parse(JSON.stringify(recipe)) } };
 }

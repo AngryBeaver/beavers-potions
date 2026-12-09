@@ -26,103 +26,184 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-abVFmDAfMIxApd1c": {
-              "id": "abVFmDAfMIxApd1c",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.abVFmDAfMIxApd1c",
-              "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
-              "name": "Jelly Bag Cap",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.abVFmDAfMIxApd1c",
+                "qty": 5,
+                "name": "Jelly Bag Cap",
+                "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "abVFmDAfMIxApd1c",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.abVFmDAfMIxApd1c",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                    "name": "Jelly Bag Cap",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-nrssiAqJHHCV1vyv": {
-              "id": "nrssiAqJHHCV1vyv",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.nrssiAqJHHCV1vyv",
-              "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
-              "name": "Yellow Stoned",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.nrssiAqJHHCV1vyv",
+                "qty": 5,
+                "name": "Yellow Stoned",
+                "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+                "data": {
+                  "component": {
+                    "id": "nrssiAqJHHCV1vyv",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.nrssiAqJHHCV1vyv",
+                    "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+                    "name": "Yellow Stoned",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-rG0lI6sHUR8b2xvD": {
-              "id": "rG0lI6sHUR8b2xvD",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.rG0lI6sHUR8b2xvD",
-              "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
-              "name": "Manticore Drops",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.rG0lI6sHUR8b2xvD",
+                "qty": 5,
+                "name": "Manticore Drops",
+                "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
+                "data": {
+                  "component": {
+                    "id": "rG0lI6sHUR8b2xvD",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.rG0lI6sHUR8b2xvD",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
+                    "name": "Manticore Drops",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "4": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-1GPYa56eLe6yUgoU": {
-              "id": "1GPYa56eLe6yUgoU",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.1GPYa56eLe6yUgoU",
-              "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
-              "name": "Shrimp Brain",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+          {
+            "id": "4",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.1GPYa56eLe6yUgoU",
+                "qty": 5,
+                "name": "Shrimp Brain",
+                "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+                "data": {
+                  "component": {
+                    "id": "1GPYa56eLe6yUgoU",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.1GPYa56eLe6yUgoU",
+                    "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+                    "name": "Shrimp Brain",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "5": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 3
-            }
+          {
+            "id": "5",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
+                "qty": 3,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 500,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-a5e-Item-vXJxudEhpp6hpdOe": {
-              "id": "vXJxudEhpp6hpdOe",
-              "uuid": "Compendium.beavers-potions.potions-a5e.Item.vXJxudEhpp6hpdOe",
-              "img": "icons/consumables/potions/bottle-metal-yellow-gray.webp",
-              "name": "Casters Overtime Superior",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-a5e.Item.vXJxudEhpp6hpdOe",
+                "qty": 1,
+                "name": "Casters Overtime Superior",
+                "img": "icons/consumables/potions/bottle-metal-yellow-gray.webp",
+                "data": {
+                  "component": {
+                    "id": "vXJxudEhpp6hpdOe",
+                    "uuid": "Compendium.beavers-potions.potions-a5e.Item.vXJxudEhpp6hpdOe",
+                    "img": "icons/consumables/potions/bottle-metal-yellow-gray.webp",
+                    "name": "Casters Overtime Superior",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 500
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 13,
                     "skill": "arc"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

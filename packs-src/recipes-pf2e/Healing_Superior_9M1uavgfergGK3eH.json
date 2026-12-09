@@ -34,92 +34,161 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-90BJIBWtxLN3SMHn": {
-              "id": "90BJIBWtxLN3SMHn",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.90BJIBWtxLN3SMHn",
-              "img": "icons/consumables/mushrooms/convex-bolete-brown.webp",
-              "name": "Penny Bun",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.90BJIBWtxLN3SMHn",
+                "qty": 5,
+                "name": "Penny Bun",
+                "img": "icons/consumables/mushrooms/convex-bolete-brown.webp",
+                "data": {
+                  "component": {
+                    "id": "90BJIBWtxLN3SMHn",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.90BJIBWtxLN3SMHn",
+                    "img": "icons/consumables/mushrooms/convex-bolete-brown.webp",
+                    "name": "Penny Bun",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-MNUTlx4UjXSRzW25": {
-              "id": "MNUTlx4UjXSRzW25",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.MNUTlx4UjXSRzW25",
-              "img": "icons/consumables/mushrooms/conical-bell-orange-white.webp",
-              "name": "Guepinia",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.MNUTlx4UjXSRzW25",
+                "qty": 5,
+                "name": "Guepinia",
+                "img": "icons/consumables/mushrooms/conical-bell-orange-white.webp",
+                "data": {
+                  "component": {
+                    "id": "MNUTlx4UjXSRzW25",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.MNUTlx4UjXSRzW25",
+                    "img": "icons/consumables/mushrooms/conical-bell-orange-white.webp",
+                    "name": "Guepinia",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-nrssiAqJHHCV1vyv": {
-              "id": "nrssiAqJHHCV1vyv",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.nrssiAqJHHCV1vyv",
-              "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
-              "name": "Yellow Stoned",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.nrssiAqJHHCV1vyv",
+                "qty": 5,
+                "name": "Yellow Stoned",
+                "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+                "data": {
+                  "component": {
+                    "id": "nrssiAqJHHCV1vyv",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.nrssiAqJHHCV1vyv",
+                    "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+                    "name": "Yellow Stoned",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "4": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 2
-            }
+          {
+            "id": "4",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
+                "qty": 2,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 2
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 250,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-pf2e-equipment-srd-Item-G7haQ5gDt30ftJLC": {
-              "id": "G7haQ5gDt30ftJLC",
-              "uuid": "Compendium.pf2e.equipment-srd.Item.G7haQ5gDt30ftJLC",
-              "img": "icons/consumables/potions/bottle-round-corked-orante-red.webp",
-              "name": "Healing Potion (Moderate)",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.pf2e.equipment-srd.Item.G7haQ5gDt30ftJLC",
+                "qty": 1,
+                "name": "Healing Potion (Moderate)",
+                "img": "icons/consumables/potions/bottle-round-corked-orante-red.webp",
+                "data": {
+                  "component": {
+                    "id": "G7haQ5gDt30ftJLC",
+                    "uuid": "Compendium.pf2e.equipment-srd.Item.G7haQ5gDt30ftJLC",
+                    "img": "icons/consumables/potions/bottle-round-corked-orante-red.webp",
+                    "name": "Healing Potion (Moderate)",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 250
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 17,
                     "skill": "medicine"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

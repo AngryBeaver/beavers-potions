@@ -26,113 +26,206 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-AGQvjDL4TIPOEBHX": {
-              "id": "AGQvjDL4TIPOEBHX",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
-              "img": "modules/beavers-crafting/icons/anyOf.png",
-              "name": "Any Mushroom",
-              "type": "AnyOf",
-              "itemType": "loot",
-              "quantity": 3
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "anyOf",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                "qty": 3,
+                "name": "Any Mushroom",
+                "img": "modules/beavers-crafting/icons/anyOf.png",
+                "data": {
+                  "component": {
+                    "id": "AGQvjDL4TIPOEBHX",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                    "img": "modules/beavers-crafting/icons/anyOf.png",
+                    "name": "Any Mushroom",
+                    "type": "AnyOf",
+                    "itemType": "loot",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-AGQvjDL4TIPOEBHX": {
-              "id": "AGQvjDL4TIPOEBHX",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
-              "img": "modules/beavers-crafting/icons/anyOf.png",
-              "name": "Any Mushroom",
-              "type": "AnyOf",
-              "itemType": "loot",
-              "quantity": 3
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "anyOf",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                "qty": 3,
+                "name": "Any Mushroom",
+                "img": "modules/beavers-crafting/icons/anyOf.png",
+                "data": {
+                  "component": {
+                    "id": "AGQvjDL4TIPOEBHX",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                    "img": "modules/beavers-crafting/icons/anyOf.png",
+                    "name": "Any Mushroom",
+                    "type": "AnyOf",
+                    "itemType": "loot",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-AGQvjDL4TIPOEBHX": {
-              "id": "AGQvjDL4TIPOEBHX",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
-              "img": "modules/beavers-crafting/icons/anyOf.png",
-              "name": "Any Mushroom",
-              "type": "AnyOf",
-              "itemType": "loot",
-              "quantity": 3
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "anyOf",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                "qty": 3,
+                "name": "Any Mushroom",
+                "img": "modules/beavers-crafting/icons/anyOf.png",
+                "data": {
+                  "component": {
+                    "id": "AGQvjDL4TIPOEBHX",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                    "img": "modules/beavers-crafting/icons/anyOf.png",
+                    "name": "Any Mushroom",
+                    "type": "AnyOf",
+                    "itemType": "loot",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
           },
-          "4": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-AGQvjDL4TIPOEBHX": {
-              "id": "AGQvjDL4TIPOEBHX",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
-              "img": "modules/beavers-crafting/icons/anyOf.png",
-              "name": "Any Mushroom",
-              "type": "AnyOf",
-              "itemType": "loot",
-              "quantity": 3
-            }
+          {
+            "id": "4",
+            "options": [
+              {
+                "kind": "anyOf",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                "qty": 3,
+                "name": "Any Mushroom",
+                "img": "modules/beavers-crafting/icons/anyOf.png",
+                "data": {
+                  "component": {
+                    "id": "AGQvjDL4TIPOEBHX",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                    "img": "modules/beavers-crafting/icons/anyOf.png",
+                    "name": "Any Mushroom",
+                    "type": "AnyOf",
+                    "itemType": "loot",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
           },
-          "5": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-AGQvjDL4TIPOEBHX": {
-              "id": "AGQvjDL4TIPOEBHX",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
-              "img": "modules/beavers-crafting/icons/anyOf.png",
-              "name": "Any Mushroom",
-              "type": "AnyOf",
-              "itemType": "loot",
-              "quantity": 3
-            }
+          {
+            "id": "5",
+            "options": [
+              {
+                "kind": "anyOf",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                "qty": 3,
+                "name": "Any Mushroom",
+                "img": "modules/beavers-crafting/icons/anyOf.png",
+                "data": {
+                  "component": {
+                    "id": "AGQvjDL4TIPOEBHX",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AGQvjDL4TIPOEBHX",
+                    "img": "modules/beavers-crafting/icons/anyOf.png",
+                    "name": "Any Mushroom",
+                    "type": "AnyOf",
+                    "itemType": "loot",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
           },
-          "6": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 3
-            }
+          {
+            "id": "6",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                "qty": 3,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 250,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-tables-pf1-RollTable-rYKKOSkRoX5zmgJ3": {
-              "id": "rYKKOSkRoX5zmgJ3",
-              "uuid": "Compendium.beavers-potions.tables-pf1.RollTable.rYKKOSkRoX5zmgJ3",
-              "img": "icons/tools/laboratory/vials-blue-pink.webp",
-              "name": "Rare Potions",
-              "type": "RollTable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "table",
+                "ref": "Compendium.beavers-potions.tables-pf1.RollTable.rYKKOSkRoX5zmgJ3",
+                "qty": 1,
+                "name": "Rare Potions",
+                "img": "icons/tools/laboratory/vials-blue-pink.webp",
+                "data": {
+                  "component": {
+                    "id": "rYKKOSkRoX5zmgJ3",
+                    "uuid": "Compendium.beavers-potions.tables-pf1.RollTable.rYKKOSkRoX5zmgJ3",
+                    "img": "icons/tools/laboratory/vials-blue-pink.webp",
+                    "name": "Rare Potions",
+                    "type": "RollTable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 250
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 13,
                     "skill": "kar"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

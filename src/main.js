@@ -1,6 +1,7 @@
 // Beaver's Potions: the potions work with the game system alone; the rules a system has no effect for are
 // implemented here, the system specific parts are in src/systems/<system>.js.
 import { NS } from "./util.js";
+import { checkOutdatedRecipes } from "./outdated.js";
 import { setSystem, sys } from "./system.js";
 import { drink, endOnAction } from "./use.js";
 import "./effects.js";
@@ -37,3 +38,6 @@ Hooks.once("ready", () => {
   if (!sys.id || sys.id === "pf2e" || CONFIG.statusEffects.some((s) => s.id === "silenced")) return;
   CONFIG.statusEffects.push({ id: "silenced", name: `${NS}.silenced`, img: "icons/svg/silenced.svg" });
 });
+
+// after an update: asks the Gamemaster to delete older copies of the compendium recipes in the world
+checkOutdatedRecipes(NS, "beavers-potions");

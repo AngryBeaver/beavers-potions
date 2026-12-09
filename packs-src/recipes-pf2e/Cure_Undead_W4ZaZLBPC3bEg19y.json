@@ -34,59 +34,92 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-iw2D0a2gXp3lu7iJ": {
-              "id": "iw2D0a2gXp3lu7iJ",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.iw2D0a2gXp3lu7iJ",
-              "img": "icons/consumables/mushrooms/convex-green-brown.webp",
-              "name": "Ghoule Groats",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.iw2D0a2gXp3lu7iJ",
+                "qty": 5,
+                "name": "Ghoule Groats",
+                "img": "icons/consumables/mushrooms/convex-green-brown.webp",
+                "data": {
+                  "component": {
+                    "id": "iw2D0a2gXp3lu7iJ",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.iw2D0a2gXp3lu7iJ",
+                    "img": "icons/consumables/mushrooms/convex-green-brown.webp",
+                    "name": "Ghoule Groats",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 5,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf2e-Item-tEG8DYWsIjsnq89H": {
-              "id": "tEG8DYWsIjsnq89H",
-              "uuid": "Compendium.beavers-potions.potions-pf2e.Item.tEG8DYWsIjsnq89H",
-              "img": "icons/consumables/potions/bottle-conical-corked-labeled-skull-poison-green.webp",
-              "name": "Cure Undead",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf2e.Item.tEG8DYWsIjsnq89H",
+                "qty": 1,
+                "name": "Cure Undead",
+                "img": "icons/consumables/potions/bottle-conical-corked-labeled-skull-poison-green.webp",
+                "data": {
+                  "component": {
+                    "id": "tEG8DYWsIjsnq89H",
+                    "uuid": "Compendium.beavers-potions.potions-pf2e.Item.tEG8DYWsIjsnq89H",
+                    "img": "icons/consumables/potions/bottle-conical-corked-labeled-skull-poison-green.webp",
+                    "name": "Cure Undead",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 5
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 13,
                     "skill": "religion"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

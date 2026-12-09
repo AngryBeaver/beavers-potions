@@ -43,59 +43,92 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-Item-NHWQ6levQ3apHpN2": {
-              "id": "NHWQ6levQ3apHpN2",
-              "uuid": "Compendium.beavers-potions.ingredients.Item.NHWQ6levQ3apHpN2",
-              "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
-              "name": "Silver Dart",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients.Item.NHWQ6levQ3apHpN2",
+                "qty": 5,
+                "name": "Silver Dart",
+                "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "NHWQ6levQ3apHpN2",
+                    "uuid": "Compendium.beavers-potions.ingredients.Item.NHWQ6levQ3apHpN2",
+                    "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
+                    "name": "Silver Dart",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 5,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-Item-SUJ0FsFU1YlW8Ail": {
-              "id": "SUJ0FsFU1YlW8Ail",
-              "uuid": "Compendium.beavers-potions.potions.Item.SUJ0FsFU1YlW8Ail",
-              "img": "icons/consumables/potions/bottle-conical-corked-purple.webp",
-              "name": "Repair Glue",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions.Item.SUJ0FsFU1YlW8Ail",
+                "qty": 1,
+                "name": "Repair Glue",
+                "img": "icons/consumables/potions/bottle-conical-corked-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "SUJ0FsFU1YlW8Ail",
+                    "uuid": "Compendium.beavers-potions.potions.Item.SUJ0FsFU1YlW8Ail",
+                    "img": "icons/consumables/potions/bottle-conical-corked-purple.webp",
+                    "name": "Repair Glue",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 5
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 8,
                     "skill": "nat"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

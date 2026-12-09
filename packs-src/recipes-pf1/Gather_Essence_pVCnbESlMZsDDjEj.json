@@ -26,59 +26,93 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-iluiCHKksYVhsxwk": {
-              "id": "iluiCHKksYVhsxwk",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.iluiCHKksYVhsxwk",
-              "img": "modules/beavers-crafting/icons/anyOf.png",
-              "name": "Any Potion",
-              "type": "AnyOf",
-              "itemType": "loot",
-              "quantity": 1
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "anyOf",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.iluiCHKksYVhsxwk",
+                "qty": 1,
+                "name": "Any Potion",
+                "img": "modules/beavers-crafting/icons/anyOf.png",
+                "data": {
+                  "component": {
+                    "id": "iluiCHKksYVhsxwk",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.iluiCHKksYVhsxwk",
+                    "img": "modules/beavers-crafting/icons/anyOf.png",
+                    "name": "Any Potion",
+                    "type": "AnyOf",
+                    "itemType": "loot",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 5,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                "qty": 1,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 5
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 12,
                     "skill": "kar"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "const essence = {\n  id: \"dozjFH55CR4npT6F\",\n  uuid: \"Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F\",\n  type: \"Item\",\n  itemType: \"loot\",\n  name: \"Magical Essence\",\n  img: \"icons/tools/laboratory/bowl-powder-purple.webp\",\n  quantity: 1\n};\nconst perRarity = { common: 0, uncommon: 2, rare: 4, veryRare: 8, legendary: 16, artifact: 32 };\nfor (const ingredient of Object.values(recipeData.input[1] ?? {})) {\n  const item = await ingredient.getEntity();\n  const rarity = item?.flags?.[\"beavers-potions\"]?.rarity ?? item?.system?.rarity;\n  // one essence is in the recipe's result already: add what the rarity gives on top of it\n  essence.quantity = (perRarity[rarity] ?? 1) - 1;\n  if (essence.quantity !== 0) result.updateComponent(\"produced\", essence);\n  break;\n}",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true,
+        "code": "{\n  async chosen(ingredient, section) {\n    if (section !== \"costs\" || ingredient.kind !== \"item\") return;\n    const item = await fromUuid(ingredient.ref);\n    const rarity = item?.flags?.[\"beavers-potions\"]?.rarity ?? item?.system?.rarity;\n    const perRarity = { common: 0, uncommon: 2, rare: 4, veryRare: 8, legendary: 16, artifact: 32 };\n    const quantity = perRarity[rarity] ?? 1;\n    const essence = ctx.results.find((r) => r.ref.endsWith(\"dozjFH55CR4npT6F\"));\n    if (!essence) return;\n    if (quantity > 0) essence.qty = quantity;\n    else ctx.results.remove(essence);\n  }\n}"
       }
     }
   }

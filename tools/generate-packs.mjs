@@ -12,7 +12,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { POTIONS, PRICES } from "./potions.mjs";
-import { ANY_MUSHROOM, ANY_POTION, ESSENCE, GATHER_ESSENCE_MACRO, MUSHROOMS, RECIPES, TABLES } from "./recipes.mjs";
+import { ANY_MUSHROOM, ANY_POTION, ESSENCE, GATHER_ESSENCE_CODE, MUSHROOMS, RECIPES, TABLES } from "./recipes.mjs";
 import {
   ANY_MUSHROOM_MACRO,
   anyPotionMacro,
@@ -102,8 +102,8 @@ function generate(system) {
   let recipes = 0;
   for (const [id, name, gp, skill, dc, inputs, result] of RECIPES) {
     if (!components.has(result)) continue; // e.g. no SRD healing potion of that strength in the system
-    const macro = name === "Gather Essence" ? GATHER_ESSENCE_MACRO(uuid("ingredients", ESSENCE[0]), system.lootType) : "";
-    const flags = recipeFlags({ name, gp, skill: system.skills[skill], dc: system.dc?.(dc) ?? dc, inputs, result }, lookup, macro);
+    const code = name === "Gather Essence" ? GATHER_ESSENCE_CODE : "";
+    const flags = recipeFlags({ gp, skill: system.skills[skill], dc: system.dc?.(dc) ?? dc, inputs, result }, lookup, code);
     write(dir("recipes"), system.recipe(id, name, RECIPE_DESCRIPTION(system.skillLabels[skill], system.dc?.(dc) ?? dc), flags));
     recipes++;
   }

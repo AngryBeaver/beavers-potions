@@ -26,81 +26,138 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-qK9o4MD82WmUgXP8": {
-              "id": "qK9o4MD82WmUgXP8",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.qK9o4MD82WmUgXP8",
-              "img": "icons/consumables/mushrooms/bell-shiitake-brown.webp",
-              "name": "Vanilla Mob",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.qK9o4MD82WmUgXP8",
+                "qty": 5,
+                "name": "Vanilla Mob",
+                "img": "icons/consumables/mushrooms/bell-shiitake-brown.webp",
+                "data": {
+                  "component": {
+                    "id": "qK9o4MD82WmUgXP8",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.qK9o4MD82WmUgXP8",
+                    "img": "icons/consumables/mushrooms/bell-shiitake-brown.webp",
+                    "name": "Vanilla Mob",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-OOFUAGixSqsgyT29": {
-              "id": "OOFUAGixSqsgyT29",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.OOFUAGixSqsgyT29",
-              "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
-              "name": "Hansel and Gretel",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.OOFUAGixSqsgyT29",
+                "qty": 5,
+                "name": "Hansel and Gretel",
+                "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+                "data": {
+                  "component": {
+                    "id": "OOFUAGixSqsgyT29",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.OOFUAGixSqsgyT29",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+                    "name": "Hansel and Gretel",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 1
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
+                "qty": 1,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 50,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-a5e-Item-cWELUkq6t7rP6Ryo": {
-              "id": "cWELUkq6t7rP6Ryo",
-              "uuid": "Compendium.beavers-potions.potions-a5e.Item.cWELUkq6t7rP6Ryo",
-              "img": "icons/consumables/potions/bottle-metal-yellow-gray.webp",
-              "name": "Casters Overtime",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-a5e.Item.cWELUkq6t7rP6Ryo",
+                "qty": 1,
+                "name": "Casters Overtime",
+                "img": "icons/consumables/potions/bottle-metal-yellow-gray.webp",
+                "data": {
+                  "component": {
+                    "id": "cWELUkq6t7rP6Ryo",
+                    "uuid": "Compendium.beavers-potions.potions-a5e.Item.cWELUkq6t7rP6Ryo",
+                    "img": "icons/consumables/potions/bottle-metal-yellow-gray.webp",
+                    "name": "Casters Overtime",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 50
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 10,
                     "skill": "arc"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

@@ -43,81 +43,138 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-Item-Q8Mlg9WpuW6zKqes": {
-              "id": "Q8Mlg9WpuW6zKqes",
-              "uuid": "Compendium.beavers-potions.ingredients.Item.Q8Mlg9WpuW6zKqes",
-              "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
-              "name": "Gloat Glow",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients.Item.Q8Mlg9WpuW6zKqes",
+                "qty": 5,
+                "name": "Gloat Glow",
+                "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
+                "data": {
+                  "component": {
+                    "id": "Q8Mlg9WpuW6zKqes",
+                    "uuid": "Compendium.beavers-potions.ingredients.Item.Q8Mlg9WpuW6zKqes",
+                    "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
+                    "name": "Gloat Glow",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-Item-NHWQ6levQ3apHpN2": {
-              "id": "NHWQ6levQ3apHpN2",
-              "uuid": "Compendium.beavers-potions.ingredients.Item.NHWQ6levQ3apHpN2",
-              "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
-              "name": "Silver Dart",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients.Item.NHWQ6levQ3apHpN2",
+                "qty": 5,
+                "name": "Silver Dart",
+                "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "NHWQ6levQ3apHpN2",
+                    "uuid": "Compendium.beavers-potions.ingredients.Item.NHWQ6levQ3apHpN2",
+                    "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
+                    "name": "Silver Dart",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 1
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients.Item.dozjFH55CR4npT6F",
+                "qty": 1,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 50,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-Item-RhTbotaKOkFunnJ3": {
-              "id": "RhTbotaKOkFunnJ3",
-              "uuid": "Compendium.beavers-potions.potions.Item.RhTbotaKOkFunnJ3",
-              "img": "icons/consumables/potions/bottle-pear-corked-labeled-ornamental-purple.webp",
-              "name": "Overconfident",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions.Item.RhTbotaKOkFunnJ3",
+                "qty": 1,
+                "name": "Overconfident",
+                "img": "icons/consumables/potions/bottle-pear-corked-labeled-ornamental-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "RhTbotaKOkFunnJ3",
+                    "uuid": "Compendium.beavers-potions.potions.Item.RhTbotaKOkFunnJ3",
+                    "img": "icons/consumables/potions/bottle-pear-corked-labeled-ornamental-purple.webp",
+                    "name": "Overconfident",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 50
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 10,
                     "skill": "nat"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

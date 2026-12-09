@@ -26,81 +26,138 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-XFwqSg3NggqCvxlu": {
-              "id": "XFwqSg3NggqCvxlu",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.XFwqSg3NggqCvxlu",
-              "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
-              "name": "Fly Agaric",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.XFwqSg3NggqCvxlu",
+                "qty": 5,
+                "name": "Fly Agaric",
+                "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+                "data": {
+                  "component": {
+                    "id": "XFwqSg3NggqCvxlu",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.XFwqSg3NggqCvxlu",
+                    "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+                    "name": "Fly Agaric",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dVFbblELstFhBgeW": {
-              "id": "dVFbblELstFhBgeW",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dVFbblELstFhBgeW",
-              "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
-              "name": "Rainblow",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dVFbblELstFhBgeW",
+                "qty": 5,
+                "name": "Rainblow",
+                "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dVFbblELstFhBgeW",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dVFbblELstFhBgeW",
+                    "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
+                    "name": "Rainblow",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 1
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                "qty": 1,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 50,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf1-Item-0aHuyVIccJtLDbtq": {
-              "id": "0aHuyVIccJtLDbtq",
-              "uuid": "Compendium.beavers-potions.potions-pf1.Item.0aHuyVIccJtLDbtq",
-              "img": "icons/consumables/potions/bottle-corked-empty.webp",
-              "name": "Glimpse of Future",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf1.Item.0aHuyVIccJtLDbtq",
+                "qty": 1,
+                "name": "Glimpse of Future",
+                "img": "icons/consumables/potions/bottle-corked-empty.webp",
+                "data": {
+                  "component": {
+                    "id": "0aHuyVIccJtLDbtq",
+                    "uuid": "Compendium.beavers-potions.potions-pf1.Item.0aHuyVIccJtLDbtq",
+                    "img": "icons/consumables/potions/bottle-corked-empty.webp",
+                    "name": "Glimpse of Future",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 50
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 10,
                     "skill": "khi"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

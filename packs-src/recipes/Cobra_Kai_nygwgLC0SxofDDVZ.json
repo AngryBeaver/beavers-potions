@@ -43,59 +43,92 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-Item-EBn04GlzYZdMi23m": {
-              "id": "EBn04GlzYZdMi23m",
-              "uuid": "Compendium.beavers-potions.ingredients.Item.EBn04GlzYZdMi23m",
-              "img": "icons/consumables/mushrooms/helm-purple-shiny.webp",
-              "name": "Astrid Lindworm",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients.Item.EBn04GlzYZdMi23m",
+                "qty": 5,
+                "name": "Astrid Lindworm",
+                "img": "icons/consumables/mushrooms/helm-purple-shiny.webp",
+                "data": {
+                  "component": {
+                    "id": "EBn04GlzYZdMi23m",
+                    "uuid": "Compendium.beavers-potions.ingredients.Item.EBn04GlzYZdMi23m",
+                    "img": "icons/consumables/mushrooms/helm-purple-shiny.webp",
+                    "name": "Astrid Lindworm",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 5,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-Item-MChWuF8FTz5vOntg": {
-              "id": "MChWuF8FTz5vOntg",
-              "uuid": "Compendium.beavers-potions.potions.Item.MChWuF8FTz5vOntg",
-              "img": "icons/consumables/potions/bottle-conical-corked-cyan.webp",
-              "name": "Cobra Kai",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions.Item.MChWuF8FTz5vOntg",
+                "qty": 1,
+                "name": "Cobra Kai",
+                "img": "icons/consumables/potions/bottle-conical-corked-cyan.webp",
+                "data": {
+                  "component": {
+                    "id": "MChWuF8FTz5vOntg",
+                    "uuid": "Compendium.beavers-potions.potions.Item.MChWuF8FTz5vOntg",
+                    "img": "icons/consumables/potions/bottle-conical-corked-cyan.webp",
+                    "name": "Cobra Kai",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 5
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 8,
                     "skill": "arc"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

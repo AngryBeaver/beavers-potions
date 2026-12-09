@@ -34,81 +34,138 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-abVFmDAfMIxApd1c": {
-              "id": "abVFmDAfMIxApd1c",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.abVFmDAfMIxApd1c",
-              "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
-              "name": "Jelly Bag Cap",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.abVFmDAfMIxApd1c",
+                "qty": 5,
+                "name": "Jelly Bag Cap",
+                "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "abVFmDAfMIxApd1c",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.abVFmDAfMIxApd1c",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                    "name": "Jelly Bag Cap",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-1GPYa56eLe6yUgoU": {
-              "id": "1GPYa56eLe6yUgoU",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.1GPYa56eLe6yUgoU",
-              "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
-              "name": "Shrimp Brain",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.1GPYa56eLe6yUgoU",
+                "qty": 5,
+                "name": "Shrimp Brain",
+                "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+                "data": {
+                  "component": {
+                    "id": "1GPYa56eLe6yUgoU",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.1GPYa56eLe6yUgoU",
+                    "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+                    "name": "Shrimp Brain",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 1
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
+                "qty": 1,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 50,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf2e-Item-Xw46DSfi4sKT8nWz": {
-              "id": "Xw46DSfi4sKT8nWz",
-              "uuid": "Compendium.beavers-potions.potions-pf2e.Item.Xw46DSfi4sKT8nWz",
-              "img": "icons/consumables/potions/bottle-round-corked-green.webp",
-              "name": "Tree Friend",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf2e.Item.Xw46DSfi4sKT8nWz",
+                "qty": 1,
+                "name": "Tree Friend",
+                "img": "icons/consumables/potions/bottle-round-corked-green.webp",
+                "data": {
+                  "component": {
+                    "id": "Xw46DSfi4sKT8nWz",
+                    "uuid": "Compendium.beavers-potions.potions-pf2e.Item.Xw46DSfi4sKT8nWz",
+                    "img": "icons/consumables/potions/bottle-round-corked-green.webp",
+                    "name": "Tree Friend",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 50
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 15,
                     "skill": "nature"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

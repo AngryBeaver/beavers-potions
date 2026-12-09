@@ -25,59 +25,92 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-D35E-Item-yaAARBHnqhZCn3kG": {
-              "id": "yaAARBHnqhZCn3kG",
-              "uuid": "Compendium.beavers-potions.ingredients-D35E.Item.yaAARBHnqhZCn3kG",
-              "img": "icons/consumables/mushrooms/cluster-red-brown.webp",
-              "name": "Bongo Wombo",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-D35E.Item.yaAARBHnqhZCn3kG",
+                "qty": 5,
+                "name": "Bongo Wombo",
+                "img": "icons/consumables/mushrooms/cluster-red-brown.webp",
+                "data": {
+                  "component": {
+                    "id": "yaAARBHnqhZCn3kG",
+                    "uuid": "Compendium.beavers-potions.ingredients-D35E.Item.yaAARBHnqhZCn3kG",
+                    "img": "icons/consumables/mushrooms/cluster-red-brown.webp",
+                    "name": "Bongo Wombo",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 5,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-D35E-Item-kSlCgJX5DO7u0F6a": {
-              "id": "kSlCgJX5DO7u0F6a",
-              "uuid": "Compendium.beavers-potions.potions-D35E.Item.kSlCgJX5DO7u0F6a",
-              "img": "icons/consumables/potions/bottle-circular-corked-labeled-green.webp",
-              "name": "Cure Disease",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-D35E.Item.kSlCgJX5DO7u0F6a",
+                "qty": 1,
+                "name": "Cure Disease",
+                "img": "icons/consumables/potions/bottle-circular-corked-labeled-green.webp",
+                "data": {
+                  "component": {
+                    "id": "kSlCgJX5DO7u0F6a",
+                    "uuid": "Compendium.beavers-potions.potions-D35E.Item.kSlCgJX5DO7u0F6a",
+                    "img": "icons/consumables/potions/bottle-circular-corked-labeled-green.webp",
+                    "name": "Cure Disease",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 5
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 8,
                     "skill": "hea"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

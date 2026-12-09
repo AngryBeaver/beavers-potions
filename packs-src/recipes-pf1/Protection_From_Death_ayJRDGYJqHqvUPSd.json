@@ -26,103 +26,184 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-qX7GnE8q1YsDKhr7": {
-              "id": "qX7GnE8q1YsDKhr7",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.qX7GnE8q1YsDKhr7",
-              "img": "icons/consumables/mushrooms/crimini-button-brown.webp",
-              "name": "EldStuff Boxed",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.qX7GnE8q1YsDKhr7",
+                "qty": 5,
+                "name": "EldStuff Boxed",
+                "img": "icons/consumables/mushrooms/crimini-button-brown.webp",
+                "data": {
+                  "component": {
+                    "id": "qX7GnE8q1YsDKhr7",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.qX7GnE8q1YsDKhr7",
+                    "img": "icons/consumables/mushrooms/crimini-button-brown.webp",
+                    "name": "EldStuff Boxed",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-OOFUAGixSqsgyT29": {
-              "id": "OOFUAGixSqsgyT29",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.OOFUAGixSqsgyT29",
-              "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
-              "name": "Hansel and Gretel",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.OOFUAGixSqsgyT29",
+                "qty": 5,
+                "name": "Hansel and Gretel",
+                "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+                "data": {
+                  "component": {
+                    "id": "OOFUAGixSqsgyT29",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.OOFUAGixSqsgyT29",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+                    "name": "Hansel and Gretel",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-MNUTlx4UjXSRzW25": {
-              "id": "MNUTlx4UjXSRzW25",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.MNUTlx4UjXSRzW25",
-              "img": "icons/consumables/mushrooms/conical-bell-orange-white.webp",
-              "name": "Guepinia",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.MNUTlx4UjXSRzW25",
+                "qty": 5,
+                "name": "Guepinia",
+                "img": "icons/consumables/mushrooms/conical-bell-orange-white.webp",
+                "data": {
+                  "component": {
+                    "id": "MNUTlx4UjXSRzW25",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.MNUTlx4UjXSRzW25",
+                    "img": "icons/consumables/mushrooms/conical-bell-orange-white.webp",
+                    "name": "Guepinia",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "4": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-Q8Mlg9WpuW6zKqes": {
-              "id": "Q8Mlg9WpuW6zKqes",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.Q8Mlg9WpuW6zKqes",
-              "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
-              "name": "Gloat Glow",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "4",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.Q8Mlg9WpuW6zKqes",
+                "qty": 5,
+                "name": "Gloat Glow",
+                "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
+                "data": {
+                  "component": {
+                    "id": "Q8Mlg9WpuW6zKqes",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.Q8Mlg9WpuW6zKqes",
+                    "img": "icons/consumables/mushrooms/umbontae-hot-pink.webp",
+                    "name": "Gloat Glow",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "5": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 3
-            }
+          {
+            "id": "5",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                "qty": 3,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 3
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 500,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf1-Item-rwiqgjX2sHoB5H3k": {
-              "id": "rwiqgjX2sHoB5H3k",
-              "uuid": "Compendium.beavers-potions.potions-pf1.Item.rwiqgjX2sHoB5H3k",
-              "img": "icons/consumables/potions/flask-corked-red-glow.webp",
-              "name": "Protection From Death",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf1.Item.rwiqgjX2sHoB5H3k",
+                "qty": 1,
+                "name": "Protection From Death",
+                "img": "icons/consumables/potions/flask-corked-red-glow.webp",
+                "data": {
+                  "component": {
+                    "id": "rwiqgjX2sHoB5H3k",
+                    "uuid": "Compendium.beavers-potions.potions-pf1.Item.rwiqgjX2sHoB5H3k",
+                    "img": "icons/consumables/potions/flask-corked-red-glow.webp",
+                    "name": "Protection From Death",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 500
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 13,
                     "skill": "kre"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

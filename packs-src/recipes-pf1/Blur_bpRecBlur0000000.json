@@ -26,92 +26,161 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-AAfrnuKdmek8QYqV": {
-              "id": "AAfrnuKdmek8QYqV",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AAfrnuKdmek8QYqV",
-              "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
-              "name": "Viscid Ghost",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.AAfrnuKdmek8QYqV",
+                "qty": 5,
+                "name": "Viscid Ghost",
+                "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "AAfrnuKdmek8QYqV",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.AAfrnuKdmek8QYqV",
+                    "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
+                    "name": "Viscid Ghost",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-Q2IL3nSljRbVrhnt": {
-              "id": "Q2IL3nSljRbVrhnt",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.Q2IL3nSljRbVrhnt",
-              "img": "icons/consumables/mushrooms/alien-spotted-blue.webp",
-              "name": "Star Dip",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.Q2IL3nSljRbVrhnt",
+                "qty": 5,
+                "name": "Star Dip",
+                "img": "icons/consumables/mushrooms/alien-spotted-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "Q2IL3nSljRbVrhnt",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.Q2IL3nSljRbVrhnt",
+                    "img": "icons/consumables/mushrooms/alien-spotted-blue.webp",
+                    "name": "Star Dip",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dVFbblELstFhBgeW": {
-              "id": "dVFbblELstFhBgeW",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dVFbblELstFhBgeW",
-              "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
-              "name": "Rainblow",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 5
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dVFbblELstFhBgeW",
+                "qty": 5,
+                "name": "Rainblow",
+                "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dVFbblELstFhBgeW",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dVFbblELstFhBgeW",
+                    "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
+                    "name": "Rainblow",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "4": {
-            "Compendium-beavers-potions-ingredients-pf1-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "loot",
-              "quantity": 2
-            }
+          {
+            "id": "4",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                "qty": 2,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf1.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "loot",
+                    "quantity": 2
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 250,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf1-Item-GC5EmcU3FzX8o4Mi": {
-              "id": "GC5EmcU3FzX8o4Mi",
-              "uuid": "Compendium.beavers-potions.potions-pf1.Item.GC5EmcU3FzX8o4Mi",
-              "img": "icons/consumables/potions/bottle-round-label-cork-blue.webp",
-              "name": "Blur",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf1.Item.GC5EmcU3FzX8o4Mi",
+                "qty": 1,
+                "name": "Blur",
+                "img": "icons/consumables/potions/bottle-round-label-cork-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "GC5EmcU3FzX8o4Mi",
+                    "uuid": "Compendium.beavers-potions.potions-pf1.Item.GC5EmcU3FzX8o4Mi",
+                    "img": "icons/consumables/potions/bottle-round-label-cork-blue.webp",
+                    "name": "Blur",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 250
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 12,
                     "skill": "kar"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

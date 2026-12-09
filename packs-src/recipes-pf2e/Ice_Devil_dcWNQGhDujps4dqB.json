@@ -34,114 +34,207 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-rG0lI6sHUR8b2xvD": {
-              "id": "rG0lI6sHUR8b2xvD",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.rG0lI6sHUR8b2xvD",
-              "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
-              "name": "Manticore Drops",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.rG0lI6sHUR8b2xvD",
+                "qty": 5,
+                "name": "Manticore Drops",
+                "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
+                "data": {
+                  "component": {
+                    "id": "rG0lI6sHUR8b2xvD",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.rG0lI6sHUR8b2xvD",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
+                    "name": "Manticore Drops",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-dVFbblELstFhBgeW": {
-              "id": "dVFbblELstFhBgeW",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dVFbblELstFhBgeW",
-              "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
-              "name": "Rainblow",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.dVFbblELstFhBgeW",
+                "qty": 5,
+                "name": "Rainblow",
+                "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dVFbblELstFhBgeW",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dVFbblELstFhBgeW",
+                    "img": "icons/consumables/mushrooms/umbontae-pink-purple.webp",
+                    "name": "Rainblow",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-AAfrnuKdmek8QYqV": {
-              "id": "AAfrnuKdmek8QYqV",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.AAfrnuKdmek8QYqV",
-              "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
-              "name": "Viscid Ghost",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.AAfrnuKdmek8QYqV",
+                "qty": 5,
+                "name": "Viscid Ghost",
+                "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "AAfrnuKdmek8QYqV",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.AAfrnuKdmek8QYqV",
+                    "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
+                    "name": "Viscid Ghost",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "4": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-1GPYa56eLe6yUgoU": {
-              "id": "1GPYa56eLe6yUgoU",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.1GPYa56eLe6yUgoU",
-              "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
-              "name": "Shrimp Brain",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "4",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.1GPYa56eLe6yUgoU",
+                "qty": 5,
+                "name": "Shrimp Brain",
+                "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+                "data": {
+                  "component": {
+                    "id": "1GPYa56eLe6yUgoU",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.1GPYa56eLe6yUgoU",
+                    "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+                    "name": "Shrimp Brain",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "5": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-OOFUAGixSqsgyT29": {
-              "id": "OOFUAGixSqsgyT29",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.OOFUAGixSqsgyT29",
-              "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
-              "name": "Hansel and Gretel",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "5",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.OOFUAGixSqsgyT29",
+                "qty": 5,
+                "name": "Hansel and Gretel",
+                "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+                "data": {
+                  "component": {
+                    "id": "OOFUAGixSqsgyT29",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.OOFUAGixSqsgyT29",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+                    "name": "Hansel and Gretel",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "6": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+          {
+            "id": "6",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
+                "qty": 5,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 750,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf2e-Item-VnjrJ7YTYshlbm01": {
-              "id": "VnjrJ7YTYshlbm01",
-              "uuid": "Compendium.beavers-potions.potions-pf2e.Item.VnjrJ7YTYshlbm01",
-              "img": "icons/consumables/potions/bottle-ornate-bat-teal.webp",
-              "name": "Ice Devil",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf2e.Item.VnjrJ7YTYshlbm01",
+                "qty": 1,
+                "name": "Ice Devil",
+                "img": "icons/consumables/potions/bottle-ornate-bat-teal.webp",
+                "data": {
+                  "component": {
+                    "id": "VnjrJ7YTYshlbm01",
+                    "uuid": "Compendium.beavers-potions.potions-pf2e.Item.VnjrJ7YTYshlbm01",
+                    "img": "icons/consumables/potions/bottle-ornate-bat-teal.webp",
+                    "name": "Ice Devil",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 750
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 19,
                     "skill": "religion"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

@@ -34,59 +34,92 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-pf2e-Item-abVFmDAfMIxApd1c": {
-              "id": "abVFmDAfMIxApd1c",
-              "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.abVFmDAfMIxApd1c",
-              "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
-              "name": "Jelly Bag Cap",
-              "type": "Item",
-              "itemType": "treasure",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-pf2e.Item.abVFmDAfMIxApd1c",
+                "qty": 5,
+                "name": "Jelly Bag Cap",
+                "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "abVFmDAfMIxApd1c",
+                    "uuid": "Compendium.beavers-potions.ingredients-pf2e.Item.abVFmDAfMIxApd1c",
+                    "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+                    "name": "Jelly Bag Cap",
+                    "type": "Item",
+                    "itemType": "treasure",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 5,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-pf2e-Item-Qqh06crGN0I4wQuj": {
-              "id": "Qqh06crGN0I4wQuj",
-              "uuid": "Compendium.beavers-potions.potions-pf2e.Item.Qqh06crGN0I4wQuj",
-              "img": "icons/consumables/potions/bottle-bulb-corked-green.webp",
-              "name": "Bug Shield",
-              "type": "Item",
-              "itemType": "consumable",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-pf2e.Item.Qqh06crGN0I4wQuj",
+                "qty": 1,
+                "name": "Bug Shield",
+                "img": "icons/consumables/potions/bottle-bulb-corked-green.webp",
+                "data": {
+                  "component": {
+                    "id": "Qqh06crGN0I4wQuj",
+                    "uuid": "Compendium.beavers-potions.potions-pf2e.Item.Qqh06crGN0I4wQuj",
+                    "img": "icons/consumables/potions/bottle-bulb-corked-green.webp",
+                    "name": "Bug Shield",
+                    "type": "Item",
+                    "itemType": "consumable",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 5
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 13,
                     "skill": "nature"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }

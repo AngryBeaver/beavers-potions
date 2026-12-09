@@ -1,3 +1,13 @@
+# 4.0.0
+- The recipes are stored in the shape of Beaver's Crafting 5.0, Gather Essence's code uses its API (`ctx`); the setting
+  "Code on the 4.x API" of Beaver's Crafting no longer lists it. Needs Beaver's Crafting 5.1.2 or newer: the recipes
+  are used from the compendium, nothing to import
+- Upgrading: **delete the recipes you imported into the world before**; they are the old version, and a world recipe
+  with the same name replaces the compendium's, also for players who can't see it. Recipes characters learned
+  before keep working until Beaver's Crafting 6.0: give them again to get the new version
+- After an update the Gamemaster is told when the world has older copies of the compendium recipes
+  and can delete them with one click; asked at every login until "Delete them" or "Keep them" is chosen.
+
 # 3.1.1
 - Cobra Kai and Ice Devil transform you in every system: outside dnd5e an effect with the form's AC, speed, size and
   blindsight, its hit points as temporary hit points and its attacks; the token shows the form (pf2e: a battle form,

@@ -26,81 +26,138 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {},
-        "input": {
-          "1": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-nrssiAqJHHCV1vyv": {
-              "id": "nrssiAqJHHCV1vyv",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.nrssiAqJHHCV1vyv",
-              "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
-              "name": "Yellow Stoned",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+        "version": 5,
+        "kind": "recipe",
+        "folder": "Beaver's Potions",
+        "activation": [],
+        "requires": [],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.nrssiAqJHHCV1vyv",
+                "qty": 5,
+                "name": "Yellow Stoned",
+                "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+                "data": {
+                  "component": {
+                    "id": "nrssiAqJHHCV1vyv",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.nrssiAqJHHCV1vyv",
+                    "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+                    "name": "Yellow Stoned",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "2": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-yaAARBHnqhZCn3kG": {
-              "id": "yaAARBHnqhZCn3kG",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.yaAARBHnqhZCn3kG",
-              "img": "icons/consumables/mushrooms/cluster-red-brown.webp",
-              "name": "Bongo Wombo",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 5
-            }
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.yaAARBHnqhZCn3kG",
+                "qty": 5,
+                "name": "Bongo Wombo",
+                "img": "icons/consumables/mushrooms/cluster-red-brown.webp",
+                "data": {
+                  "component": {
+                    "id": "yaAARBHnqhZCn3kG",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.yaAARBHnqhZCn3kG",
+                    "img": "icons/consumables/mushrooms/cluster-red-brown.webp",
+                    "name": "Bongo Wombo",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 5
+                  }
+                }
+              }
+            ]
           },
-          "3": {
-            "Compendium-beavers-potions-ingredients-a5e-Item-dozjFH55CR4npT6F": {
-              "id": "dozjFH55CR4npT6F",
-              "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
-              "img": "icons/tools/laboratory/bowl-powder-purple.webp",
-              "name": "Magical Essence",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 1
-            }
+          {
+            "id": "3",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
+                "qty": 1,
+                "name": "Magical Essence",
+                "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                "data": {
+                  "component": {
+                    "id": "dozjFH55CR4npT6F",
+                    "uuid": "Compendium.beavers-potions.ingredients-a5e.Item.dozjFH55CR4npT6F",
+                    "img": "icons/tools/laboratory/bowl-powder-purple.webp",
+                    "name": "Magical Essence",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "currency",
+            "options": [
+              {
+                "kind": "money",
+                "ref": "gp",
+                "qty": 50,
+                "name": "gp",
+                "img": ""
+              }
+            ]
           }
-        },
-        "output": {
-          "1": {
-            "Compendium-beavers-potions-potions-a5e-Item-FL9Yuouc8V8OTrbP": {
-              "id": "FL9Yuouc8V8OTrbP",
-              "uuid": "Compendium.beavers-potions.potions-a5e.Item.FL9Yuouc8V8OTrbP",
-              "img": "icons/consumables/potions/bottle-round-label-cork-green.webp",
-              "name": "Restoration Lesser",
-              "type": "Item",
-              "itemType": "object",
-              "quantity": 1
-            }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.beavers-potions.potions-a5e.Item.FL9Yuouc8V8OTrbP",
+                "qty": 1,
+                "name": "Restoration Lesser",
+                "img": "icons/consumables/potions/bottle-round-label-cork-green.webp",
+                "data": {
+                  "component": {
+                    "id": "FL9Yuouc8V8OTrbP",
+                    "uuid": "Compendium.beavers-potions.potions-a5e.Item.FL9Yuouc8V8OTrbP",
+                    "img": "icons/consumables/potions/bottle-round-label-cork-green.webp",
+                    "name": "Restoration Lesser",
+                    "type": "Item",
+                    "itemType": "object",
+                    "quantity": 1
+                  }
+                }
+              }
+            ]
           }
-        },
-        "currency": {
-          "name": "gp",
-          "value": 50
-        },
-        "beaversTests": {
-          "fails": 1,
-          "consume": true,
-          "failsInARow": false,
-          "ands": {
-            "1": {
+        ],
+        "checks": {
+          "steps": [
+            {
               "hits": 1,
-              "ors": {
-                "1": {
+              "options": [
+                {
                   "type": "SkillTest",
                   "data": {
                     "dc": 10,
                     "skill": "med"
                   }
                 }
-              }
+              ]
             }
-          }
+          ],
+          "fails": 1,
+          "failsInARow": false
         },
-        "macro": "",
-        "folder": "Beaver's Potions",
-        "kind": "recipe"
+        "consumeOnFail": true
       }
     }
   }
