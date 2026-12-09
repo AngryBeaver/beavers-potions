@@ -1,3 +1,8 @@
+# 4.0.1
+- Needs Beaver's Crafting 5.1.4 or newer: it tells the Gamemaster about old copies of the recipes in the world, for
+  all Beaver's modules in one short dialog (before, each module asked on its own). It also finds copies without a
+  record of their compendium (by name) and copies imported with Foundry 11; a long list scrolls.
+
 # 4.0.0
 - The recipes are stored in the shape of Beaver's Crafting 5.0, Gather Essence's code uses its API (`ctx`); the setting
   "Code on the 4.x API" of Beaver's Crafting no longer lists it. Needs Beaver's Crafting 5.1.2 or newer: the recipes

@@ -86,7 +86,7 @@ Effects end by themselves when their time is up (Foundry's effect durations: in 
 Auras, regeneration and damage to other creatures are handled by the Gamemaster's client: a Gamemaster must be connected.
 
 ## Brewing with Beaver's Crafting
-Beaver's Crafting (5.1.2 or newer) is optional. With it, everyone who may see the compendium "Recipes" can brew from
+Beaver's Crafting (5.1.4 or newer) is optional. With it, everyone who may see the compendium "Recipes" can brew from
 it, nothing to import; give your characters the mushrooms. Every recipe needs a skill check, gold and mostly Magical
 Essence.
 

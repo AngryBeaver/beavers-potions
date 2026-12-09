@@ -293,7 +293,7 @@
         "type": "module",
         "reason": "brew the potions from the recipes and ingredients",
         "compatibility": {
-          "minimum": "5.1.2"
+          "minimum": "5.1.4"
         }
       }
     ]
@@ -301,5 +301,10 @@
   "compatibility": {
     "minimum": "13",
     "verified": "14"
+  },
+  "flags": {
+    "beavers-crafting": {
+      "outdatedCheck": true
+    }
   }
 }
